@@ -40,3 +40,15 @@ Estudando | Análise e Desenvolvimento de Sistemas... 🚀
 </div>
 
 
+# 📊 GitHub Stats
+
+<div align="center">
+  <img height="160"
+    src="https://github-readme-stats.vercel.app/api?username=arosamarcella&show_icons=true&theme=radical&hide_border=true&locale=pt-br"
+    alt="Estatísticas do GitHub" />
+
+  <img height="160"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=arosamarcella&layout=compact&theme=radical&hide_border=true&locale=pt-br"
+    alt="Linguagens mais usadas" />
+</div>
+
