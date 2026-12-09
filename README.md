@@ -32,10 +32,3 @@ Estudando | Análise e Desenvolvimento de Sistemas... 🚀
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="Flask logo" /> <img width="12" />
 </div>
 
-
-# 📊 GitHub Stats
-<div align="center"> 
-  <div align="center"> <img height="160" src="https://github-readme-stats.vercel.app/api?username=arosamarcella&showicons=true&theme=radical&hideborder=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arosamarcella&layout=compact&theme=radical&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" /> </div>
-</div>
-
