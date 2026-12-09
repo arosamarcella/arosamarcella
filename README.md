@@ -8,7 +8,7 @@ Estudando | Análise e Desenvolvimento de Sistemas... 🚀
     <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo" />
   </a>
 
-  <a href="mailto:nascimentomarcella808@gmail.com">
+  <a href="mailto:arosamarcella@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
   </a>
 
@@ -35,8 +35,8 @@ Estudando | Análise e Desenvolvimento de Sistemas... 🚀
 
 # 📊 GitHub Stats
 <div align="center"> 
-  <div align="center"> <img height="160" src="https://github-readme-stats.vercel.app/api?username=mllrosa&showicons=true&theme=radical&hideborder=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mllrosa&layout=compact&theme=radical&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" /> </div>
+  <div align="center"> <img height="160" src="https://github-readme-stats.vercel.app/api?username=arosamarcella&showicons=true&theme=radical&hideborder=true&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arosamarcella&layout=compact&theme=radical&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" /> </div>
 </div>
 
 
